@@ -1,0 +1,17 @@
+{
+    "benzines": [
+        {"marka": "Toyota", "tipus": "RAV4", "evjarat": 2021, "ar_millio_ft": 11.5, "teljesitmeny_le": 175},
+        {"marka": "Suzuki", "tipus": "SX4 S-Cross", "evjarat": 2023, "ar_millio_ft": 8.2, "teljesitmeny_le": 129},
+        {"marka": "Mazda", "tipus": "CX-5", "evjarat": 2020, "ar_millio_ft": 9.8, "teljesitmeny_le": 165},
+        {"marka": "Ford", "tipus": "Focus", "evjarat": 2019, "ar_millio_ft": 5.9, "teljesitmeny_le": 125},
+        {"marka": "Honda", "tipus": "Civic", "evjarat": 2022, "ar_millio_ft": 10.4, "teljesitmeny_le": 182},
+        {"marka": "Volkswagen", "tipus": "Golf", "evjarat": 2018, "ar_millio_ft": 6.1, "teljesitmeny_le": 130}
+    ],
+    "elektromos": [
+        {"marka": "Tesla", "tipus": "Model 3", "evjarat": 2022, "ar_millio_ft": 14.9, "teljesitmeny_le": 283},
+        {"marka": "Hyundai", "tipus": "Ioniq 5", "evjarat": 2023, "ar_millio_ft": 16.5, "teljesitmeny_le": 217},
+        {"marka": "Volkswagen", "tipus": "ID.4", "evjarat": 2021, "ar_millio_ft": 13.2, "teljesitmeny_le": 204},
+        {"marka": "Kia", "tipus": "EV6", "evjarat": 2023, "ar_millio_ft": 17.8, "teljesitmeny_le": 229},
+        {"marka": "Nissan", "tipus": "Leaf", "evjarat": 2020, "ar_millio_ft": 7.4, "teljesitmeny_le": 150}
+    ]
+}

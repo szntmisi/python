@@ -6,8 +6,6 @@
 
 
 #1
-
-"""
 konyvek = []
 
 with open ( 'doga2.txt', 'r',encoding='utf-8') as fin:
@@ -26,11 +24,3 @@ while i < len(konyvek) and not (konyvek[2] == "Jiles Veina"):
 
 Van i > len(konyvek) 
 print(f"{if Van "Van Benne Jiles" else "Nincs Benne"}")
-
-
-"""
-konyvek = []
-with open ("doga2.txt","r",encoding='UTF-8') as fin :
-    fin.readline()
-    for sor in fin:
-        seged_lista = sor.strip().split(",")
