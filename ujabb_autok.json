@@ -1,0 +1,37 @@
+[
+    {
+        "marka": "Suzuki",
+        "tipus": "SX4 S-Cross",
+        "evjarat": 2023,
+        "ar_millio_ft": 8.2,
+        "teljesitmeny_le": 129
+    },
+    {
+        "marka": "Honda",
+        "tipus": "Civic",
+        "evjarat": 2022,
+        "ar_millio_ft": 10.4,
+        "teljesitmeny_le": 182
+    },
+    {
+        "marka": "Tesla",
+        "tipus": "Model 3",
+        "evjarat": 2022,
+        "ar_millio_ft": 14.9,
+        "teljesitmeny_le": 283
+    },
+    {
+        "marka": "Hyundai",
+        "tipus": "Ioniq 5",
+        "evjarat": 2023,
+        "ar_millio_ft": 16.5,
+        "teljesitmeny_le": 217
+    },
+    {
+        "marka": "Kia",
+        "tipus": "EV6",
+        "evjarat": 2023,
+        "ar_millio_ft": 17.8,
+        "teljesitmeny_le": 229
+    }
+]
